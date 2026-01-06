@@ -1,0 +1,123 @@
+/* frontend/src/App.css */
+
+/* 1. ULTIMATE RESET - Start from a completely clean slate */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. HTML and BODY with Background Image */
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  
+  /* Background Image for the whole app */
+  background-image: url('./images/backgroundc.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+/* 3. THE APP CONTAINER - Main layout manager */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100vw;
+}
+
+/* 4. THE NAVBAR - Professional styling and alignment */
+.navbar {
+  position: fixed; /* Add this to make navbar stay at top */
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100vw;
+  background-color: #1a252f;
+  color: #ffffff;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  height: 70px;
+  z-index: 1000; /* Add this to ensure navbar stays on top */
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #3498db;
+}
+
+.navbar-nav {
+  list-style-type: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.nav-item {
+  margin-left: 1.5rem;
+}
+
+.nav-link {
+  color: #bdc3c7;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  white-space: nowrap; /* Prevents link text from wrapping */
+}
+
+.nav-link:hover {
+  color: #ffffff;
+  background-color: #34495e;
+}
+
+.navbar-logout-btn {
+  background-color: #e74c3c;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.navbar-logout-btn:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+}
+
+/* 5. THE MAIN CONTENT AREA */
+.main-content {
+  flex-grow: 1;
+  padding: 2rem;
+  padding-top: 90px; /* Add top padding to account for navbar height */
+  background-color: transparent;
+  width: 100%;
+}
